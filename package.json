@@ -1,0 +1,17 @@
+{
+  "name": "belcebu-discord-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npx tsx src/index.ts",
+    "deploy-commands": "npx tsx src/deploy-commands.ts"
+  },
+  "dependencies": {
+    "@discordjs/voice": "0.19.2",
+    "discord.js": "14.26.4",
+    "tweetnacl": "1.0.3",
+    "tsx": "4.21.0"
+  },
+  "engines": { "node": ">=20" }
+}
